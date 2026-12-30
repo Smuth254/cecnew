@@ -34,7 +34,7 @@ A modern, responsive website for Calvary Evangelistic Church built with vanilla 
 ├── script.js           # All JavaScript interactivity
 ├── public/
 │   └── images/
-│       ├── logo.jpg             # Church logo
+│       ├── logo.png             # Church logo
 │       ├── hero-banner.jpg       # Hero section image
 │       ├── pastor.jpg            # Pastor photo
 │       ├── community.jpg         # Community group image
@@ -127,7 +127,7 @@ Edit the contact section in `index.html`:
 - Service times
 
 ### Update Images
-Replace images in `public/images/` with your own church photos
+Replace images in `images/` with your own church photos
 
 ### Modify Colors
 Update CSS variables in `style.css`:
