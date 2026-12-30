@@ -1697,3 +1697,15 @@ p {
 .py-xl {
     padding: var(--spacing-xl) 0;
 }
+@media (max-width: 768px) {
+    .nav-menu.active {
+        display: flex !important;
+        flex-direction: column;
+        top: 70px;
+        left:0;
+        width: 100%;
+        background: var(--primary-color);
+        padding:20px;
+        z-index:999;
+    }
+}
