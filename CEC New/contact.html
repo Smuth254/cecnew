@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Us - Calvary Evangelistic Church">
+    <title>Contact Us - Calvary Evangelistic Church</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="public/images/logo.jpg" alt="Calvary Evangelistic Church Logo" class="logo-img">
+                <span>Calvary Church</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>We'd Love to Hear From You</p>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="section section-light">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="section-subtitle">Reach Out to Us</p>
+            <div class="grid grid-2">
+                <div class="contact-info">
+                    <h3>Contact Details</h3>
+                    <div class="info-item">
+                        <h4>Address</h4>
+                        <p>123 Faith Avenue<br>Community Road<br>City Name, State ZIP</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+254712345678">+254 712 345 678</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Email</h4>
+                        <p><a href="mailto:info@calvaryevangelistic.org">info@calvaryevangelistic.org</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Office Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 5:00 PM<br>Saturday & Sunday: Call ahead</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm" class="form">
+                        <div class="form-group">
+                            <label for="contactName">Full Name</label>
+                            <input type="text" id="contactName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Times Section -->
+    <section class="section">
+        <div class="container">
+            <h2>Service Times</h2>
+            <p class="section-subtitle">Join Us for Worship</p>
+            <div class="service-times">
+                <div class="time-item">
+                    <h3>Sunday Services</h3>
+                    <p><strong>8:00 AM</strong> - Traditional Worship Service</p>
+                    <p><strong>10:30 AM</strong> - Contemporary Worship Service</p>
+                </div>
+                <div class="time-item">
+                    <h3>Midweek Programs</h3>
+                    <p><strong>Wednesday 7:00 PM</strong> - Bible Study</p>
+                    <p><strong>Thursday 6:30 PM</strong> - Prayer Meeting</p>
+                </div>
+                <div class="time-item">
+                    <h3>Saturday Programs</h3>
+                    <p><strong>10:00 AM</strong> - Discipleship Class</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prayer Requests Section -->
+    <section class="section section-light">
+        <div class="container">
+            <h2>Prayer Requests</h2>
+            <p class="section-subtitle">We Are Here to Pray With You</p>
+            <div class="grid grid-2">
+                <div class="prayer-info">
+                    <h3>How We Can Pray</h3>
+                    <p>Prayer is central to our faith and community. Whether you're facing challenges, celebrating victories, or need spiritual intercession, we want to lift you up in prayer.</p>
+                    <p>Your prayer requests are treated with confidentiality and compassion. Our prayer team will remember you in our intercessions.</p>
+                    <ul class="prayer-types">
+                        <li>Personal & Family Requests</li>
+                        <li>Health & Healing</li>
+                        <li>Thanksgiving & Praise</li>
+                        <li>Guidance & Direction</li>
+                        <li>Deliverance & Freedom</li>
+                        <li>Community Concerns</li>
+                    </ul>
+                </div>
+                <div class="prayer-form">
+                    <h3>Submit a Prayer Request</h3>
+                    <form id="prayerForm" class="form">
+                        <div class="form-group">
+                            <label for="prayerName">Your Name</label>
+                            <input type="text" id="prayerName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="prayerEmail">Email Address</label>
+                            <input type="email" id="prayerEmail" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="prayerRequest">Prayer Request</label>
+                            <textarea id="prayerRequest" name="prayerRequest" rows="5" placeholder="Share what you'd like us to pray about..." required></textarea>
+                        </div>
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="prayerConfidential" name="confidential" checked>
+                            <label for="prayerConfidential">Please keep my request confidential</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit Prayer Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Giving Section -->
+    <section id="giving" class="section">
+        <div class="container">
+            <h2>Support Our Ministry</h2>
+            <p class="section-subtitle">Give & Make a Difference</p>
+            <div class="giving-content">
+                <div class="giving-section">
+                    <h3>Why We Give</h3>
+                    <p>Giving is an act of worship and partnership with God. Your tithes, offerings, and donations enable our church to minister effectively, serve the community, and spread the gospel.</p>
+                    <p>Every gift, no matter the size, makes a difference in advancing God's kingdom and transforming lives.</p>
+                </div>
+
+                <div class="giving-options">
+                    <h3>Ways to Give</h3>
+                    <div class="grid grid-2">
+                        <div class="giving-method">
+                            <h4>Online Giving</h4>
+                            <p>Give securely online using your bank account or card. Set up one-time or recurring donations for your convenience.</p>
+                            <button class="btn btn-primary" onclick="alert('Online giving portal coming soon!')">Give Online</button>
+                        </div>
+                        <div class="giving-method">
+                            <h4>Mobile Payment</h4>
+                            <p>Use M-Pesa or other mobile payment services. Our M-Pesa Paybill Number: 522533</p>
+                            <p><strong>Account Number:</strong> 6436439</p>
+                        </div>
+                        <div class="giving-method">
+                            <h4>Bank Transfer</h4>
+                            <p>Send your donation directly to our church bank account. Contact the office for banking details.</p>
+                            <button class="btn btn-primary" onclick="alert('Contact office for bank details')">Request Details</button>
+                        </div>
+                        <div class="giving-method">
+                            <h4>In-Person Giving</h4>
+                            <p>Bring your offerings during our Sunday worship services. We have multiple giving stations available.</p>
+                            <p>Services: 8:00 AM & 10:30 AM on Sundays</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="giving-uses">
+                    <h3>Where Your Giving Goes</h3>
+                    <div class="grid grid-3">
+                        <div class="use-item">
+                            <h4>Ministry & Outreach</h4>
+                            <p>Supporting community programs, evangelism, and spiritual growth initiatives</p>
+                        </div>
+                        <div class="use-item">
+                            <h4>Church Operations</h4>
+                            <p>Building maintenance, utilities, and operational costs</p>
+                        </div>
+                        <div class="use-item">
+                            <h4>Staff & Ministry</h4>
+                            <p>Supporting our pastoral team and ministry leaders</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Placeholder) -->
+    <section class="section section-light">
+        <div class="container">
+            <h2>Visit Us</h2>
+            <p class="section-subtitle">Find Our Location</p>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.819471833434!2d36.8!3d-1.2!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMc6bIDI3JzI5LjIi!5e0!3m2!1sen!2sng!4v1234567890" width="100%" height="400" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <p class="section-subtitle">Common Questions Answered</p>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h4>Are visitors welcome?</h4>
+                    <p>Absolutely! We welcome all visitors. Our greeters will help orient you, and we have various ministries for all ages.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>What should I expect during the service?</h4>
+                    <p>We have worship through music, prayer, biblical teaching, and fellowship. The atmosphere is warm and welcoming for both first-timers and long-time members.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Do you have childcare during services?</h4>
+                    <p>Yes! We offer nursery care for infants and toddlers, and children's church for kids during our main services.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>How can I become a member?</h4>
+                    <p>Speak with our pastoral staff during or after a service, or call our office. We have a membership class that helps you understand our church family.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>How can I get involved in ministry?</h4>
+                    <p>We have many opportunities to serve! Visit our Community page or speak with a staff member to find where you can use your gifts.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Do you accept online giving?</h4>
+                    <p>Yes! We provide multiple giving options including online, mobile payment, and bank transfer for your convenience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Left Section: Logo and Description -->
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="public/images/logo.jpg" alt="Calvary Evangelistic Church Logo" class="footer-logo-img">
+                    <span>Calvary Evangelistic Church</span>
+                </div>
+                <p>We are an amazing family of passionate followers of Jesus, a bible-based Centre for global impact, transforming the world for Christ!</p>
+                <p>We hope you will enjoy our interaction online as you get to know us better. We look forward to worshiping with you soon.</p>
+            </div>
+
+            <!-- Middle Section: Contact Information -->
+            <div class="footer-section">
+                <h4>Contact Information</h4>
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <p>123 Faith Avenue, Community Rd, City Name</p>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">⏰</span>
+                    <p>Service Time: Sunday 8:00 AM - 10:30 AM</p>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <p><a href="mailto:info@calvaryevangelistic.org">info@calvaryevangelistic.org</a></p>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🌐</span>
+                    <p><a href="#">www.calvaryevangelistic.org</a></p>
+                </div>
+            </div>
+
+            <!-- Right Section: Quick Links -->
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="quick-links">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="community.html">COMMUNITY</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Social Media and Copyright -->
+        <div class="footer-bottom">
+            <p>&copy; 2024 Calvary Evangelistic Church. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="https://facebook.com" target="_blank" class="social-link" title="Facebook">
+                    <span>f</span>
+                </a>
+                <a href="https://instagram.com" target="_blank" class="social-link" title="Instagram">
+                    <span>📷</span>
+                </a>
+                <a href="https://youtube.com" target="_blank" class="social-link" title="YouTube">
+                    <span>▶</span>
+                </a>
+                <a href="https://twitter.com" target="_blank" class="social-link" title="Twitter">
+                    <span>𝕏</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

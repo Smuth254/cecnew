@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calvary Evangelistic Church - A place of faith, community, and spiritual growth">
+    <meta name="theme-color" content="#1e3a5f">
+    <title>Calvary Evangelistic Church - Faith, Community & Hope</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="public/images/logo.jpg" alt="Calvary Evangelistic Church Logo" class="logo-img">
+                <span>Calvary Evangelistic Church</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="public/images/hero-banner.jpg" alt="Church Worship" class="hero-image">
+            <div class="hero-overlay">
+                <h1>Welcome to Calvary Evangelistic Church</h1>
+                <p>Where we Connect People to God and to One Another</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Cards Section (Below Introduction) -->
+    <section class="feature-cards">
+        <div class="container">
+            <div class="feature-grid">
+                <!-- Meet Jesus Card -->
+                <div class="feature-card dark-blue">
+                    <h3>MEET JESUS</h3>
+                    <p>Are you weary and burdened in your heart and are willing to let God change your life? Are you rejected, wounded and seeking a way out of your predicament? Are you sick and tired of living away from the God of all Creation? Jesus invites you to come as you are, TODAY is THE best day for you to ASK JESUS INTO YOUR LIFE!</p>
+                    <button class="btn btn-light" onclick="document.getElementById('meet-jesus').scrollIntoView({behavior: 'smooth'})">CLICK HERE</button>
+                </div>
+
+                <!-- Destiny Families Card -->
+                <div class="feature-card gold">
+                    <h3>JOIN A SMALL GROUP</h3>
+                    <p>Community Groups are a great way to connect, grow and reach your neighborhood for Christ. Every week, there is an awesome fellowship of believers gathering to grow in the word and share in prayer. Small groups are the perfect place for aligning and implementing Church Core Values, Vision, Mission, providing primary care to each other, as well as for spiritual accountability.</p>
+                    <button class="btn btn-dark" onclick="window.location.href='community.html'">JOIN NOW</button>
+                </div>
+
+                <!-- Prayer Card -->
+                <div class="feature-card dark-blue">
+                    <h3>PRAYER REQUESTS</h3>
+                    <p>Prayer is a key value here at Calvary Evangelistic Church. We believe that much of the increase and blessings we've seen over the years is a direct result of our commitment to pray. The more we advance in taking territories for God and seeing lives transformed, the deeper our foundations in prayer need to be.</p>
+                    <button class="btn btn-light" onclick="document.getElementById('connect-form').scrollIntoView({behavior: 'smooth'})">SUBMIT REQUEST</button>
+                </div>
+
+                <!-- Give/Donate Card -->
+                <div class="feature-card gold">
+                    <h3>GIVE/DONATE</h3>
+                    <p>See what God can do through your generous giving. Give a one-time gift, or schedule recurring giving using your checking account, debit, or credit card. For your tithes, offerings and special giving, this is a simple and secure way to partner with God in changing lives for eternity.</p>
+                    <button class="btn btn-dark" onclick="window.location.href='contact.html#giving'">GIVE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Meet Jesus Section -->
+    <section id="meet-jesus" class="section section-light">
+        <div class="container">
+            <h2>Meet Jesus</h2>
+            <p class="section-subtitle">The Foundation of Our Faith</p>
+            <div class="grid grid-2">
+                <div class="card">
+                    <h3>Who Is Jesus?</h3>
+                    <p>Jesus Christ is the Son of God and the Savior of the world. He came to earth, died for our sins, and rose again to give us eternal life. At Calvary, we believe that a personal relationship with Jesus is the foundation of a meaningful life.</p>
+                </div>
+                <div class="card">
+                    <h3>His Message of Grace</h3>
+                    <p>Jesus taught us that God's love is unconditional and freely given to all who believe. Through His sacrifice on the cross, we are saved by grace, not by our works. This is the good news we share with the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonies Section -->
+    <section id="testimonies" class="section">
+        <div class="container">
+            <h2>Testimonies</h2>
+            <p class="section-subtitle">Stories of Faith and Transformation</p>
+            <div class="testimonies-carousel">
+                <div class="testimony-card active">
+                    <p class="testimony-text">"When I came to Calvary, I was broken and lost. Through the teachings and the loving community, I found my purpose in Christ. My life has been completely transformed!"</p>
+                    <p class="testimony-author">- Sarah M.</p>
+                </div>
+                <div class="testimony-card">
+                    <p class="testimony-text">"The small groups here helped me grow spiritually in ways I never thought possible. I've found lifelong friends and a deeper relationship with God."</p>
+                    <p class="testimony-author">- John D.</p>
+                </div>
+                <div class="testimony-card">
+                    <p class="testimony-text">"Coming from a place of doubt, the messages and prayer from this church family restored my faith. I'm grateful for every person here."</p>
+                    <p class="testimony-author">- Maria G.</p>
+                </div>
+                <div class="testimony-card">
+                    <p class="testimony-text">"This church changed not just my spiritual life, but my entire family. We've grown together in faith and love. Calvary is truly a blessing."</p>
+                    <p class="testimony-author">- David & Family</p>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-dot active" onclick="showTestimony(0)"></button>
+                <button class="carousel-dot" onclick="showTestimony(1)"></button>
+                <button class="carousel-dot" onclick="showTestimony(2)"></button>
+                <button class="carousel-dot" onclick="showTestimony(3)"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect With Us Section -->
+    <section id="connect-form" class="section section-light">
+        <div class="container">
+            <h2>Connect With Us</h2>
+            <p class="section-subtitle">We'd Love to Hear From You</p>
+            <div class="form-container">
+                <form id="connectForm" class="form">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Left Section: Logo and Description -->
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="public/images/logo.jpg" alt="Calvary Evangelistic Church Logo" class="footer-logo-img">
+                    <span>Calvary Evangelistic Church</span>
+                </div>
+                <p>We are an amazing family of passionate followers of Jesus, a bible-based Centre for global impact, transforming the world for Christ!</p>
+                <p>We hope you will enjoy our interaction online as you get to know us better. We look forward to worshiping with you soon.</p>
+            </div>
+
+            <!-- Middle Section: Contact Information -->
+            <div class="footer-section">
+                <h4>Contact Information</h4>
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <p>Majaoni, Bamburi, Msa</p>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">⏰</span>
+                    <p>Service Time: Sunday 8:00 AM - 9:30 AM</p>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <p><a href="mailto:info@calvaryevangelistic.org">calvaryechurchmsa@gmail.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🌐</span>
+                    <p><a href="#">www.calvaryevangelistic.org</a></p>
+                </div>
+            </div>
+
+            <!-- Right Section: Quick Links -->
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="quick-links">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="community.html">COMMUNITY</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                </ul>
+            </div>
+        </div>
+
+<!-- Social Media and Copyright -->
+<div class="footer-bottom">
+    <p>&copy; 2024 Calvary Evangelistic Church. All rights reserved.</p>
+    
+    <div class="social-icons">
+        <a href="https://facebook.com" target="_blank" class="social-link" title="Facebook">
+            <img src="facebook-logo-facebook-icon-transparent-free-png.webp" alt="Facebook">
+        </a>
+
+        <a href="https://instagram.com" target="_blank" class="social-link" title="Instagram">
+            <img src="instagram-logo-instagram-icon-transparent-free-png.webp" alt="Instagram">
+        </a>
+
+        <a href="https://youtube.com" target="_blank" class="social-link" title="YouTube">
+            <img src="youtube.png" alt="YouTube">
+        </a>
+
+        <a href="https://twitter.com" target="_blank" class="social-link" title="Twitter">
+            <img src="new-twitter-logo-x-2023-twitter-x-logo-vector-download_691560-10808.avif" alt="Twitter">
+        </a>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
